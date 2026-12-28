@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Soleil Solutions</title>
+<meta name="description" content="Creative production, design and 3D-printed parts. Based in Vancouver, British Columbia.">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Figtree:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--sun:#E9AB17;--plum:#3D1936;--flare:#FF4D00;--paper:#FFF8E6}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font:400 1.05rem/1.65 Figtree,system-ui,sans-serif;background:var(--paper);color:var(--plum)}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:600;line-height:1.1}
+h1{font-size:clamp(2.6rem,7vw,5.8rem)}
+h2{font-size:clamp(2rem,4vw,3.2rem);margin-bottom:1.5rem}
+h3{font-size:1.6rem}
+a{color:inherit}
+header{position:absolute;inset:0 0 auto;z-index:2;display:flex;flex-wrap:wrap;gap:1.2rem;align-items:center;padding:1.5rem 6vw}
+.brand{margin-right:auto;display:flex;align-items:center;gap:.7rem;font:600 1.4rem Fraunces,Georgia,serif}
+.brand img{height:3rem}
+header a{text-decoration:none}
+button{font:inherit;cursor:pointer}
+.langs{display:flex;gap:.3rem}
+.langs button{background:none;border:1px solid var(--plum);color:inherit;border-radius:2rem;padding:.15rem .7rem}
+.langs button[aria-pressed=true]{background:var(--plum);color:var(--sun)}
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;padding:11rem 6vw 10vh;background:var(--sun);overflow:hidden}
+.hero::before{content:"";position:absolute;width:44vmin;aspect-ratio:1;border-radius:50%;background:var(--flare);right:8vw;top:20%}
+canvas{position:absolute;inset:0;width:100%;height:100%}
+.hero div{position:relative;max-width:52rem}
+.hero p{font-size:1.25rem;max-width:34rem;margin:1.5rem 0 2rem}
+.btn{display:inline-block;background:var(--plum);color:var(--sun);border:0;border-radius:2rem;padding:.85rem 1.7rem;font-weight:700;text-decoration:none}
+section{padding:6rem 6vw}
+.intro{font-size:1.3rem}
+.intro p{max-width:52rem}
+.service{display:grid;grid-template-columns:1fr 1.4fr;gap:2rem;padding:2.5rem 0;border-top:2px solid var(--sun)}
+.steps,.contact{background:var(--sun)}
+ol{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:3rem;padding-left:1.2rem}
+li::marker{font-weight:700}
+.about{max-width:64rem}
+.contact{border-top:2px solid var(--plum)}
+.contact>p{margin-bottom:1.5rem}
+form{display:grid;gap:1rem;max-width:34rem}
+input,textarea{width:100%;font:inherit;padding:.7rem;border-radius:.5rem;border:1px solid var(--plum);background:#fff;color:var(--plum);margin-top:.3rem}
+form small{font-size:.9rem}
+footer{padding:2rem 6vw;font-size:.9rem;background:var(--plum);color:var(--sun)}
+:focus-visible{outline:3px solid var(--plum);outline-offset:3px}
+@media(max-width:750px){.service{grid-template-columns:1fr}.brand{width:100%}.hero::before{right:-10vw}}
+</style>
+</head>
+<body>
+<header>
+ <span class="brand"><img src="logo.png" alt="" onerror="this.remove()">Soleil Solutions</span>
+ <a href="#services" data-fr="Services" data-es="Servicios">Services</a><a href="#about" data-fr="À propos" data-es="Nosotros">About</a><a href="#contact" data-fr="Contact" data-es="Contacto">Contact</a>
+ <div class="langs"><button type="button" data-lang="en" lang="en" aria-pressed="true">English</button><button type="button" data-lang="fr" lang="fr" aria-pressed="false">Français</button><button type="button" data-lang="es" lang="es-VE" aria-pressed="false">Español</button></div>
+</header>
+<main>
+<div class="hero">
+ <canvas aria-hidden="true"></canvas>
+ <div>
+  <h1 data-fr="Des idées brillantes, conçues pour fonctionner" data-es="Ideas brillantes, hechas para funcionar">Bright ideas, built to work</h1><p data-fr="Production créative et design, de Vancouver vers une clientèle en Colombie-Britannique, au Canada, au Venezuela, en Colombie et en Espagne." data-es="Producción creativa y diseño, desde Vancouver para clientes en Columbia Británica, Canadá, Venezuela, Colombia y España.">Creative production and design, from Vancouver to clients across British Columbia, Canada, Venezuela, Colombia and Spain.</p><a class="btn" href="#contact" data-fr="Parlez-nous de votre idée" data-es="Cuéntenos su idea">Tell us your idea</a>
+ </div>
+</div>
+<section class="intro">
+ <h2 data-fr="Quand le savoir-faire rencontre l’ingénierie" data-es="Donde el oficio se une con la ingeniería">Where craft meets engineering</h2><p data-fr="Une bonne solution exige de l’imagination et une mécanique solide. Soleil Solutions réunit les deux, du premier croquis à la pièce fonctionnelle." data-es="Una buena solución necesita imaginación y una mecánica sólida. Soleil Solutions aporta ambas, desde el primer boceto hasta la pieza que funciona.">A good solution needs imagination and solid mechanics. Soleil Solutions brings both, from the first sketch to the working part.</p>
+</section>
+<section id="services">
+ <article class="service"><h3 data-fr="Production créative et design" data-es="Producción creativa y diseño">Creative production and design</h3><p data-fr="Faire passer une idée du concept à un objet que l’on peut voir, tenir et utiliser." data-es="Llevamos una idea desde el concepto hasta algo que se puede ver, tocar y usar.">Taking an idea from concept to something you can see, hold and use.</p></article>
+ <article class="service"><h3 data-fr="Pièces imprimées en 3D" data-es="Piezas impresas en 3D">3D-printed parts</h3><p data-fr="Des pièces sur mesure, conçues en fonction de votre problème." data-es="Piezas a la medida, diseñadas según su problema.">Custom parts designed around your problem.</p></article>
+ <article class="service"><h3 data-fr="Systèmes de production alimentaire" data-es="Sistemas de producción de alimentos">Food production systems</h3><p data-fr="Le génie mécanique au service d’une production alimentaire plus efficace." data-es="Ingeniería mecánica para que la producción de alimentos sea más eficiente.">Mechanical engineering to help food production run more efficiently.</p></article>
+</section>
+<section class="steps">
+ <h2 data-fr="Comment ça se passe" data-es="Cómo trabajamos juntos">How we work together</h2>
+ <ol>
+  <li data-fr="Une courte conversation sur vos besoins." data-es="Una breve conversación sobre lo que usted necesita.">A short conversation about what you need.</li><li data-fr="Un plan clair, avec la portée et l’échéancier." data-es="Un plan claro, con el alcance y el cronograma.">A clear plan with scope and timeline.</li><li data-fr="La conception, les essais et la livraison, puis un suivi." data-es="Diseño, pruebas y entrega, seguidos de un seguimiento.">Design, testing and delivery, followed by a check-in.</li>
+ </ol>
+</section>
+<section id="about" class="about">
+ <h2 data-fr="À propos" data-es="Nosotros">About</h2><p data-fr="Soleil Solutions est dirigée par Daniel Alvarez, ingénieur mécanique et brasseur originaire du Venezuela. Le brassage et l’ingénierie partagent un réflexe : essayer, mesurer et améliorer. Daniel l’applique à l’optimisation de la production alimentaire et à la conception de pièces imprimées en 3D." data-es="Soleil Solutions está dirigida por Daniel Alvarez, ingeniero mecánico y cervecero venezolano. La cervecería y la ingeniería comparten una costumbre: probar, medir y mejorar. Daniel la aplica para optimizar la producción de alimentos y diseñar piezas impresas en 3D.">Soleil Solutions is led by Daniel Alvarez, a mechanical engineer and beer brewer from Venezuela. Brewing and engineering share a habit: test, measure and improve. Daniel brings it to optimizing food production and designing 3D-printed parts.</p>
+</section>
+<section id="contact" class="contact">
+ <h2 data-fr="Écrivez-nous" data-es="Contáctenos">Get in touch</h2>
+ <p><a href="mailto:dnl187@gmail.com">dnl187@gmail.com</a></p>
+ <form name="contact" method="POST" data-netlify="true">
+  <input type="hidden" name="form-name" value="contact">
+  <label><span data-fr="Nom" data-es="Nombre">Name</span><input name="name" autocomplete="name" required></label>
+  <label><span data-fr="Courriel" data-es="Correo electrónico">Email</span><input type="email" name="email" autocomplete="email" required></label>
+  <label><span data-fr="Message" data-es="Mensaje">Message</span><textarea name="message" rows="4" required></textarea></label>
+  <small data-fr="Nous utilisons ces renseignements uniquement pour vous répondre. Le formulaire est traité par Netlify. Écrivez-nous pour faire supprimer votre message." data-es="Usamos estos datos únicamente para responderle. El formulario es procesado por Netlify. Escríbanos si desea que eliminemos su mensaje.">We use these details only to reply to you. The form is processed by Netlify. Email us to have your message deleted.</small><button class="btn" data-fr="Envoyer le message" data-es="Enviar mensaje">Send message</button>
+ </form>
+</section>
+</main>
+<footer>© <span id="year"></span> Soleil Solutions, Vancouver</footer>
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+
+const items=[...document.querySelectorAll('[data-fr]')];
+items.forEach(e=>e.dataset.en=e.textContent);
+const langs=[...document.querySelectorAll('[data-lang]')];
+langs.forEach(btn=>btn.onclick=()=>{
+ const lang=btn.dataset.lang;
+ document.documentElement.lang=lang==='es'?'es-VE':lang;
+ items.forEach(e=>e.textContent=e.dataset[lang]);
+ langs.forEach(o=>o.setAttribute('aria-pressed',o===btn));
+});
+
+const c=document.querySelector('canvas'),x=c.getContext('2d');
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let w,h,pts,mouse={x:-999,y:-999};
+function size(){
+ w=c.width=c.offsetWidth;h=c.height=c.offsetHeight;
+ pts=Array.from({length:Math.min(90,w/14|0)},()=>({x:Math.random()*w,y:Math.random()*h,dx:Math.random()*.3-.15,dy:Math.random()*.3-.15}));
+}
+function line(a,b,max,color){
+ const d=Math.hypot(a.x-b.x,a.y-b.y);
+ if(d>max)return;
+ x.globalAlpha=(1-d/max)*.45;x.strokeStyle=color;
+ x.beginPath();x.moveTo(a.x,a.y);
+ x.quadraticCurveTo((a.x+b.x)/2+d*.15,(a.y+b.y)/2,b.x,b.y);x.stroke();
+}
+function draw(){
+ x.clearRect(0,0,w,h);
+ pts.forEach((p,i)=>{
+  if(!still){p.x+=p.dx;p.y+=p.dy;if(p.x<0||p.x>w)p.dx*=-1;if(p.y<0||p.y>h)p.dy*=-1;}
+  for(let j=i+1;j<pts.length;j++)line(p,pts[j],130,'#3D1936');
+  line(p,mouse,200,'#FF4D00');
+  x.globalAlpha=1;x.fillStyle='#3D1936';x.beginPath();x.arc(p.x,p.y,2,0,7);x.fill();
+ });
+ if(!still)requestAnimationFrame(draw);
+}
+c.parentElement.onpointermove=e=>{const r=c.getBoundingClientRect();mouse={x:e.clientX-r.left,y:e.clientY-r.top};};
+addEventListener('resize',()=>{size();if(still)draw();});
+size();draw();
+</script>
+</body>
+</html>
